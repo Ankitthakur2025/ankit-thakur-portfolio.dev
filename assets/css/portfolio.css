@@ -1,0 +1,67 @@
+/* Shared adjustments for the portfolio content and navigation. */
+#menu { background: transparent; border: 0; }
+#menu:focus-visible, .portfolio-project a:focus-visible, .experience a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+section[id] { scroll-margin-top: 7rem; }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.work .box-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+  gap: 2rem;
+  margin: 2rem 0 3rem;
+}
+.portfolio-project {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  color: #17172b;
+  border-radius: .8rem;
+  box-shadow: 0 4px 16px #0003;
+}
+.portfolio-project > img {
+  display: block;
+  width: 100%;
+  height: 17rem;
+  object-fit: cover;
+  background: #f4f4ff;
+}
+.project-body { display: flex; flex-direction: column; flex: 1; gap: .8rem; padding: 1.8rem; }
+.project-body h3 { font-size: 2rem; }
+.project-body p, .project-links a, .project-fallback { font-size: 1.5rem; line-height: 1.5; }
+.project-links { display: flex; flex-wrap: wrap; gap: .8rem 1.4rem; margin-top: auto; padding-top: .5rem; }
+.project-links a, .experience .desc a { color: #161055; text-decoration: underline; font-weight: 700; }
+.project-fallback, .project-fallback a { color: #fff; }
+.project-fallback a { text-decoration: underline; }
+.experience .content .tag { padding: 1.4rem 1.5rem .3rem; }
+.experience .content .tag h3 { font-size: 1.9rem; }
+.experience .content .desc { margin: 0; padding: .4rem 1.5rem 1.4rem; }
+.experience .content .desc p { font-size: 1.45rem; line-height: 1.55; margin: .4rem 0; }
+.experience .timeline-meta { font-weight: 700; }
+#certifications .timeline::after { background: #6557b6; }
+#certifications .content { background: #edeaff; }
+#certifications .left::before { border-left-color: #edeaff; }
+#certifications .right::before { border-right-color: #edeaff; }
+#certifications .morebtn { margin-top: 2rem; }
+@media (max-width: 600px) {
+  #certifications .left::before { border-left-color: transparent; border-right-color: #edeaff; }
+}
+#contact-status { font-size: 1.5rem; margin-top: .8rem; }
+#menu { min-width: 4.4rem; min-height: 4.4rem; line-height: 1; }
+#menu::before { content: "☰"; font-family: system-ui, sans-serif; }
+#menu[aria-expanded="true"]::before { content: "×"; }
+@media (max-width: 880px) {
+    header .navbar { background: #fff; }
+    header .navbar ul li a { color: #17172b; }
+}

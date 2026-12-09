@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ankit Thakur’s portfolio: .NET development, Python, applied machine learning, experience and verified certifications.">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <!-- Custom CSS -->
     <link rel="stylesheet" href="./assets/css/style.css">
@@ -10,8 +12,9 @@
     <!-- Favicon -->
     <link id='favicon' rel="shortcut icon" href="./assets/images/favicon.png" type="image/x-png">
     <title>Portfolio | Ankit Thakur</title>
+    <link rel="stylesheet" href="/assets/css/portfolio.css">
 </head>
-<body oncontextmenu="return false">
+<body>
 
 <!-- pre loader -->
 <!-- <div class="loader-container">
@@ -20,17 +23,18 @@
 
 <!-- navbar starts -->
 <header>
-        <a href="/" class="logo"><i class="/"></i> Ankit Thakur</a>
+        <a href="/" class="logo">Ankit Thakur</a>
 
-        <div id="menu" class="fas fa-bars"></div>
+        <button id="menu" type="button" aria-label="Toggle navigation" aria-expanded="false"></button>
         <nav class="navbar">
             <ul>
             <li><a class="active" href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#education">Education</a></li>
-            <li><a href="#work">Project</a></li>
-            <li><a href="#experience"> Certification </a></li>
+            <li><a href="#work">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#certifications">Certifications</a></li>
             <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -44,15 +48,15 @@
 
     <div class="content">
     <h2>Hi 👋<br/> I'm Ankit <span>Thakur</span></h2>
-    <p>i am into <span class="typing-text"></span></p>
+    <p>Software development, Python &amp; applied machine learning</p>
     <a href="#about" class="btn"><span>About Me</span>
       <i class="fas fa-arrow-circle-down"></i>
     </a>
     <div class="socials">
         <ul class="social-icons">
-          <li><a class="linkedin" aria-label="LinkedIn" href="https://www.linkedin.com/in/ankit-thakur025" target="_blank"><i class="fab fa-linkedin"></i></a></li> 
-          <li><a class="github" aria-label="GitHub" href="https://github.com/Ankitthakur2025" target="_blank"><i class="fab fa-github"></i></a></li>
-          <li><a class="twitter" aria-label="Twitter" href="https://x.com/Ankit6205092000" target="_blank"><i class="fab fa-twitter"></i></a></li>
+          <li><a class="linkedin" aria-label="LinkedIn" href="https://www.linkedin.com/in/ankit-thakur-at/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a></li>
+          <li><a class="github" aria-label="GitHub" href="https://github.com/Ankitthakur2025" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a></li>
+          <li><a class="twitter" aria-label="Twitter" href="https://x.com/Ankit6205092000" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a></li>
         </ul>
       </div>
     </div>
@@ -74,14 +78,8 @@
     </div>
     <div class="content">
         <h3>I'm Ankit Thakur</h3>
-        <span class="tag">Data Analyst </span>
-        
-        <p>I am a Data Analyst.
-I am Computer Science Postgraduate from Dayalbagh Educational Institute.
-I am passionate about building data-driven and explainable AI solutions.
-I develop machine learning models, analytics dashboards, and intelligent web applications using Python, SQL, and modern data tools.
-Continuously working on improving my analytical thinking and problem-solving skills.
-Love turning complex data into meaningful insights and real-world impact. </p>
+        <span class="tag">.NET Development · Python · Machine Learning</span>
+        <p>I’m a .NET Developer Intern at SPINFOCOM and an M.Sc. Computer Science graduate from Dayalbagh Educational Institute, Agra. I work with C#, ASP.NET Web Forms, and SQL Server. My portfolio also includes Python applications, computer vision, and explainable machine learning. I’m interested in early-career software development and applied AI roles.</p>
         
         <div class="box-container">
             <!-- <div class="box">
@@ -90,12 +88,12 @@ Love turning complex data into meaningful insights and real-world impact. </p>
             </div> -->
             <div class="box">
               <p><span> email : </span> ankitthakur592000@gmail.com</p>
-              <p><span> place : </span> Agra, Uttar Pradesh, India - 282001</p>
+              <p><span> place : </span> Agra, Uttar Pradesh, India</p>
             </div>
         </div>
         
         <div class="resumebtn">
-            <a href="https://drive.google.com/file/d/125ctzRj22K_chFjRIkNgy51I_de2K2yU/view?usp=sharing" target="_blank" class="btn"><span>Resume</span>
+            <a href="https://drive.google.com/file/d/125ctzRj22K_chFjRIkNgy51I_de2K2yU/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn"><span>Resume</span>
                 <i class="fas fa-chevron-right"></i>
             </a>
         </div>
@@ -142,7 +140,7 @@ Love turning complex data into meaningful insights and real-world impact. </p>
         <div class="content">
         <h3>Master of Science in Computer Science</h3>
         <p>Dayalbagh Educational Institute | DEI</p>
-        <h4>2024-2026 | Completed</h4>
+        <h4>2024–2026 · 71.5%</h4>
         </div>
     </div>
 
@@ -153,7 +151,7 @@ Love turning complex data into meaningful insights and real-world impact. </p>
       <div class="content">
       <h3>Bachelor of Vocation in Telecommunication</h3>
       <p>Dayalbagh Educational Institute | DEI</p>
-      <h4>2021-2024 | Completed</h4>
+      <h4>2021–2024 · 89.91%</h4>
       </div>
     </div>
     <div class="box">
@@ -175,12 +173,13 @@ Love turning complex data into meaningful insights and real-world impact. </p>
 <!-- work project section starts -->
 <section class="work" id="work">
 
-  <h2 class="heading"><i class="fas fa-laptop-code"></i> Projects <span>Made</span></h2>
+  <h2 class="heading"><i class="fas fa-laptop-code"></i> Selected <span>Projects</span></h2>
 
 
 
+<div class="box-container" aria-label="Selected projects"></div>
 <div class="viewall">
-  <a href="/projects" class="btn"><span>View All</span>
+  <a href="/projects/" class="btn"><span>All projects</span>
     <i class="fas fa-arrow-right"></i>
 </a>
 </div>
@@ -188,96 +187,48 @@ Love turning complex data into meaningful insights and real-world impact. </p>
 </section>
 <!-- work project section ends -->
 
-<!-- experience section starts -->
 <section class="experience" id="experience">
-
-  <h2 class="heading"><i class="fas fa-award"></i> Certification </h2>
-
+  <h2 class="heading"><i class="fas fa-briefcase" aria-hidden="true"></i> Experience</h2>
   <div class="timeline">
-
-    <div class="container right">
+    <article class="container right">
       <div class="content">
-        <div class="tag">
-          <h2>Introduction to Data Science</h2>
-        </div>
-        <div class="desc">
-            <h3>Issued by Cisco</h3>
-            <p><a href="https://www.credly.com/badges/1515183c-69c0-4f17-af00-0133930833c1/linked_in_profile" target="_blank">View Certificate</a></p>
-        </div>
+        <div class="tag"><h3>.NET Developer Intern</h3></div>
+        <div class="desc"><p class="timeline-meta">SPINFOCOM · Jul 2026 – Present</p><p>Develop and maintain applications in C# and ASP.NET Web Forms, write SQL Server queries, troubleshoot application and data issues, and build and test Crystal Reports.</p></div>
       </div>
-    </div>
-
-    <div class="container left">
+    </article>
+    <article class="container left">
       <div class="content">
-        <div class="tag">
-          <h2>Career Essentials in Generative AI </h2>
-        </div>
-        <div class="desc">
-            <h3>Issued by Microsoft & LinkedIn</h3>
-            <p><a href="https://www.linkedin.com/learning/certificates/baa0208b297b91d682651c6dba5324515fa4b7fce35dd5e90de75f6d0f8ba116" target="_blank">View Certificate</a></p>
-        </div>
+        <div class="tag"><h3>Machine Learning Intern</h3></div>
+        <div class="desc"><p class="timeline-meta">EngineerCore · May – Jul 2023</p><p>Prepared image data and worked on training and evaluating computer vision models in Python with TensorFlow and OpenCV.</p></div>
       </div>
-    </div>
-
-    <div class="container right">
-      <div class="content">
-        <div class="tag">
-          <h2>Communication Skills</h2>
-        </div>
-        <div class="desc">
-            <h3>Issued by TCS iON</h3>
-            <p><a href="https://drive.google.com/file/d/1-zeidZ-tI6NegT0dsaYY_nqXo-6HcHUI/view" target="_blank">View Certificate</a></p>
-        </div>
-      </div>
-    </div>
-
-    <div class="container left">
-      <div class="content">
-        <div class="tag">
-          <h2>AI For India 2.0</h2>
-        </div>
-        <div class="desc">
-            <h3>Issued by GUVI through Skill India Digital, under the Skill India initiative, in association with NSDC and IITM Pravartak.</h3>
-            <p><a href="https://www.guvi.in/share-certificate/h9129586c0V0saN0iK" target="_blank">View Certificate</a></p>
-        </div>
-      </div>
-    </div>
-
-    <div class="container right">
-      <div class="content">
-        <div class="tag">
-          <h2>Python for Data Sciences</h2>
-        </div>
-        <div class="desc">
-            <h3>Issued by IBM</h3>
-            <p><a href="https://www.credly.com/badges/5b637f03-a26d-490c-a7e4-52056f8ae975/linked_in_profile" target="_blank">View Certificate</a></p>
-        </div>
-      </div>
-    </div>
-
-    <div class="container left">
-      <div class="content">
-        <div class="tag">
-          <h2>SQL Certificate</h2>
-        </div>
-        <div class="desc">
-            <h3>Issued by HackerRank</h3>
-            <p><a href="https://www.hackerrank.com/certificates/1515183c-69c0-4f17-af00-0133930833c1" target="_blank">View Certificate</a></p>
-        </div>
-      </div>
-    </div>
+    </article>
   </div>
-
-  <div class="morebtn">
-    <a href="/experience" class="btn"><span>View All</span>
-      <i class="fas fa-arrow-right"></i>
-  </a>
-  </div>
-
-</div>
-
 </section>
-<!-- experience section ends -->
+
+<section class="experience" id="certifications">
+  <h2 class="heading"><i class="fas fa-award" aria-hidden="true"></i> Certifications</h2>
+  <div class="timeline">
+    <article class="container right">
+      <div class="content">
+        <div class="tag"><h3>Google AI Professional Certificate</h3></div>
+        <div class="desc"><p class="timeline-meta">Google · October 2026</p><p><a href="https://www.coursera.org/account/accomplishments/specialization/7WETWP2G011Z" target="_blank" rel="noopener noreferrer">Verify credential<span class="sr-only">: Google AI Professional Certificate</span></a></p></div>
+      </div>
+    </article>
+    <article class="container left">
+      <div class="content">
+        <div class="tag"><h3>Google AI Essentials Specialization</h3></div>
+        <div class="desc"><p class="timeline-meta">Google · September 2026</p><p><a href="https://www.coursera.org/account/accomplishments/specialization/UCQ02RMIYC56" target="_blank" rel="noopener noreferrer">Verify credential<span class="sr-only">: Google AI Essentials Specialization</span></a></p></div>
+      </div>
+    </article>
+    <article class="container right">
+      <div class="content">
+        <div class="tag"><h3>Google Prompting Essentials Specialization</h3></div>
+        <div class="desc"><p class="timeline-meta">Google · September 2026</p><p><a href="https://www.coursera.org/account/accomplishments/specialization/O9KZ2D5PLP1I" target="_blank" rel="noopener noreferrer">Verify credential<span class="sr-only">: Google Prompting Essentials Specialization</span></a></p></div>
+      </div>
+    </article>
+  </div>
+  <div class="morebtn"><a href="/experience/#certifications" class="btn">All certifications <i class="fas fa-arrow-right" aria-hidden="true"></i></a></div>
+</section>
 
 <!-- contact section starts -->
 <section class="contact" id="contact">
@@ -293,15 +244,15 @@ Love turning complex data into meaningful insights and real-world impact. </p>
       
       <div class="form-group">
         <div class="field">
-          <input type="text" name="name" placeholder="Name" required>
+          <input type="text" name="name" autocomplete="name" aria-label="Name" placeholder="Name" required>
           <i class='fas fa-user'></i>
         </div>
         <div class="field">
-          <input type="text" name="email" placeholder="Email" required>
+          <input type="email" name="email" autocomplete="email" aria-label="Email" placeholder="Email" required>
           <i class='fas fa-envelope'></i>
         </div>
         <div class="field">
-          <input type="text" name="phone" placeholder="Phone">
+          <input type="tel" name="phone" autocomplete="tel" aria-label="Phone (optional)" placeholder="Phone (optional)">
           <i class='fas fa-phone-alt'></i>
         </div>
         <div class="message">
@@ -313,6 +264,7 @@ Love turning complex data into meaningful insights and real-world impact. </p>
         <button type="submit">
           Submit <i class="fa fa-paper-plane"></i></button>
       </div>
+      <p id="contact-status" role="status"></p>
     </form>
   </div>
   </div>
@@ -337,26 +289,26 @@ Love turning complex data into meaningful insights and real-world impact. </p>
           <a href="#skills"><i class="fas fa-chevron-circle-right"></i> skills</a>
           <a href="#education"><i class="fas fa-chevron-circle-right"></i> education</a>
           <a href="#work"><i class="fas fa-chevron-circle-right"></i>project</a>
-          <a href="#experience"><i class="fas fa-chevron-circle-right"></i> Certification</a>
+          <a href="#experience"><i class="fas fa-chevron-circle-right"></i> Experience</a>
+          <a href="#certifications"><i class="fas fa-chevron-circle-right"></i> Certifications</a>
       </div>
 
       <div class="box">
           <h3>contact info</h3>
-          <p> <i class="fas fa-phone"></i>+91 925-906-06XX</p>
           <p> <i class="fas fa-envelope"></i>ankitthakur592000@gmail.com</p>
-          <p> <i class="fas fa-map-marked-alt"></i>Agra, Uttar Pradesh, India - 282001</p>
+          <p> <i class="fas fa-map-marked-alt"></i>Agra, Uttar Pradesh, India</p>
           <div class="share">
 
-              <a href="https://www.linkedin.com/in/ankit-thakur025" class="fab fa-linkedin" aria-label="LinkedIn" target="_blank"></a>
-              <a href="https://github.com/Ankitthakur2025" class="fab fa-github" aria-label="GitHub" target="_blank"></a>
-              <a href="mailto:ankitthakur592000@gmail.com" class="fas fa-envelope" aria-label="Mail" target="_blank"></a>
-              <a href="https://twitter.com/AnkitThakur2025" class="fab fa-twitter" aria-label="Twitter" target="_blank"></a>
+              <a href="https://www.linkedin.com/in/ankit-thakur-at/" class="fab fa-linkedin" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"></a>
+              <a href="https://github.com/Ankitthakur2025" class="fab fa-github" aria-label="GitHub" target="_blank" rel="noopener noreferrer"></a>
+              <a href="mailto:ankitthakur592000@gmail.com" class="fas fa-envelope" aria-label="Mail" target="_blank" rel="noopener noreferrer"></a>
+              <a href="https://twitter.com/AnkitThakur2025" class="fab fa-twitter" aria-label="Twitter" target="_blank" rel="noopener noreferrer"></a>
             
           </div>
       </div>
   </div>
 
-  <h1 class="credit">Designed with <i class="fa fa-heart pulse"></i> by <a href="https://www.linkedin.com/in/ankit-thakur025">Ankit Thakur</a></h1>
+  <h1 class="credit">Designed with <i class="fa fa-heart pulse"></i> by <a href="https://www.linkedin.com/in/ankit-thakur-at/">Ankit Thakur</a></h1>
 
 </section>
 <!-- footer section ends -->
@@ -369,10 +321,8 @@ Love turning complex data into meaningful insights and real-world impact. </p>
 
 <!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
 <!-- jquery cdn -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
-<!-- typed.js cdn -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js" integrity="sha512-1KbKusm/hAtkX5FScVR5G36wodIMnVd/aP04af06iyQTkD17szAMGNmxfNH+tEuFp3Og/P5G32L1qEC47CZbUQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
 
 <!-- particle.js links -->
 <script src="./assets/js/particles.min.js"></script>
@@ -384,14 +334,11 @@ Love turning complex data into meaningful insights and real-world impact. </p>
 <!-- scroll reveal anim -->
 <script src="https://unpkg.com/scrollreveal"></script>
 
-<script
-      type="text/javascript"
-      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"
-    ></script>
-
 <!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
 
+<script src="/assets/js/projects.js"></script>
 <script src="./assets/js/script.js"></script>
 
+<script src="/assets/js/navigation.js"></script>
 </body>
 </html>
