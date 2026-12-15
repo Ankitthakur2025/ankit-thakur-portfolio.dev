@@ -1,5 +1,13 @@
 [
   {
+    "name": ".NET Reporting & SQL Validation",
+    "desc": "Built and updated Crystal Reports in an ASP.NET Web Forms application and cross-checked fee collection totals against SQL Server.",
+    "image": null,
+    "links": {
+      "view": "https://thakur-ankit-portfolio.netlify.app/projects/dotnet-reporting/"
+    }
+  },
+  {
     "name": "Explainable AI for Healthcare",
     "desc": "M.Sc. research prototype using Python, Streamlit and SHAP to explain predictions from models evaluated on public datasets. Not intended for clinical use.",
     "image": "XAI",
