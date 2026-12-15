@@ -25,7 +25,7 @@
   {
     "name": "Mobile Sales Dashboard",
     "desc": "Created a Power BI dashboard with DAX measures, KPIs and filters to compare sales by brand, city and time period.",
-    "image": null,
+    "image": "mobile-sales-dashboard",
     "links": {
       "code": "https://github.com/Ankitthakur2025/Mobile-Sales-Dashboard"
     }
