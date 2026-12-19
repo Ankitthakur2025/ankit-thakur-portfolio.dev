@@ -4,6 +4,10 @@ A static portfolio for my applied AI, Python, and software development work. It 
 
 **Live site:** [thakur-ankit-portfolio.netlify.app](https://thakur-ankit-portfolio.netlify.app/)
 
+## Quick tour
+
+Start at **Selected Projects** for examples of model evaluation and Python application work. Then open **Experience** for the C#, ASP.NET Web Forms, and SQL Server work from my internship. The resume and contact links are available on the homepage.
+
 ## Run locally
 
 From the repository root, start a local web server (Python 3):
