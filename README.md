@@ -1,12 +1,26 @@
 # Ankit Thakur · Developer Portfolio
 
-A static portfolio for my applied AI, Python, and software development work. It includes selected projects, internship experience, skills, education, and certifications.
+**A static site showcasing my applied AI, Python, and software development work.**
 
-**Live site:** [thakur-ankit-portfolio.netlify.app](https://thakur-ankit-portfolio.netlify.app/)
+[Visit the live portfolio](https://thakur-ankit-portfolio.netlify.app/) · [Selected projects](https://thakur-ankit-portfolio.netlify.app/#work) · [Run locally](#run-locally)
 
-## Quick tour
+## Project gallery
 
-Start at **Selected Projects** for examples of model evaluation and Python application work. Then open **Experience** for the C#, ASP.NET Web Forms, and SQL Server work from my internship. The resume and contact links are available on the homepage.
+| Explainable AI for Healthcare | SwasthyaSathi |
+| --- | --- |
+| ![Streamlit healthcare prototype home screen](./assets/images/projects/XAI.png) | ![SwasthyaSathi Flask app symptom input screen](./assets/images/projects/Swasthyasathi.png) |
+| Streamlit research app with per-prediction SHAP explanations. | Flask prototype that runs a selected classifier on sample symptom inputs. |
+
+*Screenshots of the projects featured on the site.*
+
+## How the site works
+
+```mermaid
+flowchart LR
+    A["projects.json"] --> B["projects.js renders the cards"] --> C["Visitors open a demo or source repo"]
+```
+
+The homepage starts with selected work and internship experience. JavaScript loads the project list from `projects/projects.json` and builds the project cards. Each card links to the demo or source code when available. The site is served as static HTML, CSS, and JavaScript on Netlify.
 
 ## Run locally
 
