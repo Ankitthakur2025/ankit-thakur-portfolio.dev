@@ -18,9 +18,12 @@
   },
   {
     "name": "SwasthyaSathi",
-    "desc": "Compared five models and integrated the selected model into a Python Flask prototype for symptom-based classification. Not a diagnostic service.",
+    "desc": "I compared five classifiers and integrated the selected linear SVC into a Flask app. The demo maps 132 supported symptom inputs to 41 dataset labels and shows educational illustrations. Not for diagnosis.",
     "image": "Swasthyasathi",
-    "links": {}
+    "links": {
+      "view": "https://swasthyasathi-nine.vercel.app/",
+      "code": "https://github.com/Ankitthakur2025/SwasthyaSathi"
+    }
   },
   {
     "name": "Mobile Sales Dashboard",
