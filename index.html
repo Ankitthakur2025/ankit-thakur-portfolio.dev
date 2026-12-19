@@ -13,8 +13,31 @@
     <link id='favicon' rel="shortcut icon" href="./assets/images/favicon.png" type="image/x-png">
     <title>Ankit Thakur | Junior AI Engineer &amp; Python Developer Portfolio</title>
     <link rel="stylesheet" href="/assets/css/portfolio.css">
+    <style>
+      .skip-to-projects {position:fixed;left:1.5rem;top:-10rem;z-index:10001;padding:.9rem 1.3rem;background:#fff;color:#142750;border-radius:.5rem}
+      .skip-to-projects:focus {top:1rem}
+      #home .hero-kicker {border:0;padding:0;font-size:1.28rem;letter-spacing:.13em}
+      #home .content h1 {font-size:clamp(4.1rem,6vw,8.6rem);margin:.65rem 0 .85rem;letter-spacing:-.06em;line-height:1.03}
+      #home .hero-role {font-size:clamp(1.5rem,1.5vw,2rem);font-weight:700;color:#edf4ff;max-width:61rem;line-height:1.5}
+      #home .content .hero-summary {font-size:clamp(1.55rem,1.6vw,2.05rem);max-width:58rem;line-height:1.55;margin-top:1.35rem}
+      #home .hero-actions {margin-top:2.1rem}
+      #home .hero-location {font-size:1.35rem;color:#c4d6ef;margin:1.5rem 0 1rem}
+      #home .hero-contact {color:#c4d6ef;text-decoration:underline;text-underline-offset:.32em}
+      #home .hero-contact:hover {color:#fff}
+      .work .work-intro {text-align:center;max-width:62rem;margin:1.2rem auto 0;color:var(--muted);font-size:1.65rem;line-height:1.55;text-transform:none}
+      .work .recruiter-evidence {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;max-width:95rem;margin:2.6rem auto 0;padding:0;list-style:none}
+      .recruiter-evidence li {min-width:0;padding:1.45rem 1.55rem;border:1px solid var(--line);border-radius:1rem;background:#fff;text-transform:none}
+      .recruiter-evidence strong {display:block;font-size:1.48rem;color:var(--ink);margin-bottom:.4rem}
+      .recruiter-evidence span {display:block;color:var(--muted);font-size:1.37rem;line-height:1.5}
+      @media(max-width:680px){
+        #home .content h1 {font-size:clamp(4rem,10vw,6.2rem)}
+        #home .hero-role {max-width:34rem}
+        .work .recruiter-evidence {grid-template-columns:1fr;gap:.8rem}
+      }
+    </style>
 </head>
 <body>
+<a href="#work" class="skip-to-projects">Skip to projects</a>
 
 <!-- pre loader -->
 <!-- <div class="loader-container">
@@ -45,13 +68,15 @@
 <!-- hero section starts -->
 <section class="home" id="home">
     <div class="content">
-    <div class="hero-kicker">Open to Junior AI Engineer roles</div>
+    <div class="hero-kicker">Software &amp; applied AI portfolio</div>
     <h1>Ankit Thakur<span>.</span></h1>
-    <p>I build machine learning prototypes and Python apps. As a .NET Developer Intern, I also develop and maintain software with C# and SQL Server.</p>
+    <div class="hero-role">Targeting Junior AI Engineer roles · Machine Learning · Python &amp; Software Development</div>
+    <p class="hero-summary">I build and evaluate machine learning models, turn them into Python apps, and maintain C# and SQL Server applications as a .NET Developer Intern.</p>
     <div class="hero-actions">
       <a href="#work" class="btn">View selected projects <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
       <a href="https://drive.google.com/file/d/125ctzRj22K_chFjRIkNgy51I_de2K2yU/view?usp=sharing" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">View resume <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
     </div>
+    <div class="hero-location">Based in Agra · Open to Delhi NCR roles · <a class="hero-contact" href="#contact">Contact me</a></div>
     <div class="socials">
         <ul class="social-icons">
           <li><a class="linkedin" aria-label="LinkedIn" href="https://www.linkedin.com/in/ankit-thakur-at/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a></li>
@@ -71,9 +96,13 @@
 <!-- work project section starts -->
 <section class="work" id="work">
 
-  <h2 class="heading"><i class="fas fa-laptop-code"></i> Selected <span>Projects</span></h2>
-
-
+  <h2 class="heading"><i class="fas fa-laptop-code" aria-hidden="true"></i> Selected <span>Projects</span></h2>
+  <p class="work-intro">How I evaluate models, build applications, and troubleshoot software.</p>
+  <ul class="recruiter-evidence" aria-label="Technical highlights">
+    <li><strong>Applied AI &amp; Machine Learning</strong><span>Compared 10 classifiers and used SHAP to explain individual predictions.</span></li>
+    <li><strong>Python Development</strong><span>Integrated a trained model into SwasthyaSathi, a Flask web app.</span></li>
+    <li><strong>Software Development</strong><span>Maintain ASP.NET Web Forms, write SQL Server queries, and troubleshoot data and reports.</span></li>
+  </ul>
 
 <div class="box-container" aria-label="Selected projects"></div>
 <div class="viewall">
@@ -115,7 +144,7 @@
     <div class="content">
         <h3>I'm Ankit Thakur</h3>
         <span class="tag">Machine Learning · Python Development · Software Development</span>
-        <p>I’m an M.Sc. Computer Science graduate from Dayalbagh Educational Institute, Agra. For my dissertation, I evaluated 10 classifiers on public healthcare datasets and used SHAP to explain predictions in a Streamlit app. I’ve also built a Flask prototype and a real-time computer vision project. At S.P. Infocom, I develop and troubleshoot applications using C#, ASP.NET Web Forms, and SQL Server. I’m seeking Junior AI Engineer, Python Developer, or Software Developer roles.</p>
+        <p>I’m an M.Sc. Computer Science graduate from Dayalbagh Educational Institute, Agra. For my dissertation, I evaluated 10 classifiers on public healthcare datasets and used SHAP to explain predictions in a Streamlit app. I’ve also built a Flask prototype and a real-time computer vision project. At S.P. Infocom, I develop and troubleshoot applications using C#, ASP.NET Web Forms, and SQL Server. I’m open to roles as a Junior AI Engineer, Machine Learning Engineer, Python Developer, or Software Developer.</p>
         
         <div class="box-container">
             <!-- <div class="box">
