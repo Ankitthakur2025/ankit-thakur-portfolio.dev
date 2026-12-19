@@ -1,7 +1,7 @@
 [
   {
     "name": "Explainable AI for Healthcare",
-    "desc": "M.Sc. research prototype using Python, Streamlit and SHAP to explain predictions from models evaluated on public datasets. Not intended for clinical use.",
+    "desc": "Evaluated 10 classifiers on public datasets for my M.Sc. dissertation and built a Streamlit app to show what influenced predictions using SHAP. Research prototype, not for clinical use.",
     "image": "XAI",
     "links": {
       "view": "https://explainable-ai-for-healthcare-user-509w.onrender.com/",
@@ -10,7 +10,7 @@
   },
   {
     "name": "Face Emotion Recognition",
-    "desc": "Built a facial-expression classifier using Python, TensorFlow and OpenCV, with preprocessing for image inputs.",
+    "desc": "Built a seven-class facial-expression classifier using MobileNetV2 and TensorFlow, with OpenCV face detection and real-time labeling.",
     "image": "face",
     "links": {
       "code": "https://github.com/Ankitthakur2025/Face-Emotion-Recognition"
@@ -18,7 +18,7 @@
   },
   {
     "name": "SwasthyaSathi",
-    "desc": "Built an academic Flask prototype for symptom-based classification. Not a diagnostic service.",
+    "desc": "Compared five models and integrated the selected model into a Python Flask prototype for symptom-based classification. Not a diagnostic service.",
     "image": "Swasthyasathi",
     "links": {}
   },
